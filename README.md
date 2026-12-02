@@ -41,13 +41,14 @@ Six of my pull requests are merged into other teams' projects. Their maintainers
 
 ## Research that publishes its own results
 
-Five studies, each published with its pass rule fixed before the run.
+Four studies, each published with its pass rule fixed before the run.
 
 - **Quant Strategy Research Program**: edge disproven. [Case study](https://aleksandrs-portfolio.vercel.app/projects/fyp-strategy-engine)
-- **Alpha Signal Lab**: NULL. The model does not beat plain momentum. [Case study](https://aleksandrs-portfolio.vercel.app/projects/alpha-signal-lab)
 - **Prompt Placebo**: none of 39 comparisons earned a still-works verdict: 20 placebo, 17 inconclusive, 2 harmful. [Case study](https://aleksandrs-portfolio.vercel.app/projects/prompt-placebo)
 - **Football Career Trajectory Model**: NOT PROVEN. A pre-registered Monte Carlo model over 24,057 player-seasons, with a public predictions ledger. [Source](https://github.com/aleks-drozy/football-trajectory) · [Live](https://aleks-drozy.github.io/football-trajectory/) · [Case study](https://aleksandrs-portfolio.vercel.app/projects/football-trajectory)
 - **Polymarket Favourite Bias**: NOT PROVEN. A pre-registered backtest over 2,418 resolved markets: favourites win 90.6% of bets and still lose about 1% after fees. [Source](https://github.com/aleks-drozy/polymarket-favourite-bias) · [Case study](https://aleksandrs-portfolio.vercel.app/projects/polymarket-favourite-bias)
+
+**Alpha Signal Lab**: the success bar is in [`specs/methodology.md`](https://github.com/aleks-drozy/alpha-signal-lab/blob/master/specs/methodology.md), committed with the first results. Verdict: NULL. The model does not beat plain momentum. [Case study](https://aleksandrs-portfolio.vercel.app/projects/alpha-signal-lab)
 
 ## AI-agent-built Java projects, commissioned by me
 
