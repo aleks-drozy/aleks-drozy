@@ -12,7 +12,7 @@ Open to graduate roles in software engineering, quant development and data.
 
 ## How I build
 
-Java is my strongest language: the first language I learned, the one I used most at college, and the language of all my LeetCode practice. None of my public repos is hand-written Java. Elsewhere I set the design and what counts as a pass, Claude Code writes the code, and tests decide if it is done.
+Java is my strongest language: the first language I learned, the one I used most at college, and the language of all my LeetCode practice. None of my public repos is hand-written: in every project I set the design and what counts as a pass, Claude Code writes the code, and tests decide if it is done.
 
 ## Merged upstream
 
@@ -77,4 +77,4 @@ Test totals are from each repo's latest CI run, checked on 2 December 2026. Each
 - **Education:** BSc (Hons) Computer Science and Software Engineering, Maynooth University, 2026, 2:1.
 - **Experience:** Quantitative researcher and software engineer, DLT Capital, six-month full-time internship, February to July 2025 (about $15K live trading profit, self-reported).
 
-Outside Java I work with Claude Code. I set the question, the design and what counts as a pass, it writes the code, and tests decide whether it is done. The seven AI-agent-built projects above were built by AI agents end to end. I did not hand-write them.
+In every project I work with Claude Code. I set the question, the design and what counts as a pass, it writes the code, and tests decide whether it is done. The seven AI-agent-built projects above were built by AI agents end to end. I did not hand-write them.
